@@ -1,0 +1,13 @@
+C:\Users\NoelTimothyFerrer\source\repos\OrderManagementSystem\OrderManagementSystem\bin\Debug\OrderManagementSystem.exe.config
+C:\Users\NoelTimothyFerrer\source\repos\OrderManagementSystem\OrderManagementSystem\bin\Debug\OrderManagementSystem.exe
+C:\Users\NoelTimothyFerrer\source\repos\OrderManagementSystem\OrderManagementSystem\bin\Debug\OrderManagementSystem.pdb
+C:\Users\NoelTimothyFerrer\source\repos\OrderManagementSystem\OrderManagementSystem\bin\Debug\OrderManagementSystem.xml
+C:\Users\NoelTimothyFerrer\source\repos\OrderManagementSystem\OrderManagementSystem\obj\Debug\OrderManagementSystem.vbproj.AssemblyReference.cache
+C:\Users\NoelTimothyFerrer\source\repos\OrderManagementSystem\OrderManagementSystem\obj\Debug\OrderManagementSystem.vbproj.SuggestedBindingRedirects.cache
+C:\Users\NoelTimothyFerrer\source\repos\OrderManagementSystem\OrderManagementSystem\obj\Debug\OrderManagementSystem.Form1.resources
+C:\Users\NoelTimothyFerrer\source\repos\OrderManagementSystem\OrderManagementSystem\obj\Debug\OrderManagementSystem.Resources.resources
+C:\Users\NoelTimothyFerrer\source\repos\OrderManagementSystem\OrderManagementSystem\obj\Debug\OrderManagementSystem.vbproj.GenerateResource.cache
+C:\Users\NoelTimothyFerrer\source\repos\OrderManagementSystem\OrderManagementSystem\obj\Debug\OrderManagementSystem.vbproj.CoreCompileInputs.cache
+C:\Users\NoelTimothyFerrer\source\repos\OrderManagementSystem\OrderManagementSystem\obj\Debug\OrderManagementSystem.exe
+C:\Users\NoelTimothyFerrer\source\repos\OrderManagementSystem\OrderManagementSystem\obj\Debug\OrderManagementSystem.xml
+C:\Users\NoelTimothyFerrer\source\repos\OrderManagementSystem\OrderManagementSystem\obj\Debug\OrderManagementSystem.pdb
